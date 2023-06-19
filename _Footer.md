@@ -1,0 +1,1 @@
+Kami meletakkan beberapa nota ringkas
